@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.judul {
+    margin-bottom: 25px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: #2b2b2b;
+    width: 380px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.avatar {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+/* animasi idle karakter */
+.anim {
+    animation: goyang 1.4s infinite ease-in-out;
+}
+
+@keyframes goyang {
+    0% {transform: rotate(0deg);}
+    50% {transform: rotate(5deg);}
+    100% {transform: rotate(0deg);}
+}
+
+.hp-bar {
+    width: 100%;
+    height: 14px;
+    background: #555;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.hp-fill {
+    height: 100%;
+    width: 100%;
+    background: #00e676;
+    transition: 0.3s;
+}
+
+/* HP Rendah */
+.low-hp {
+    background: #ff1744 !important;
+    animation: warning 0.5s infinite;
+}
+
+@keyframes warning {
+    0% {box-shadow: 0 0 5px red;}
+    50% {box-shadow: 0 0 15px red;}
+    100% {box-shadow: 0 0 5px red;}
+}
+
+.inv button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+.btn-attack {
+    background: #ff5252;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+.btn-reset {
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #2196f3;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
